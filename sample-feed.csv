@@ -1,0 +1,4 @@
+id,title,description,link,image_link,price,availability,brand,gtin
+P-001,Cotton Tee,Soft cotton tee,https://example.test/products/cotton,https://example.test/images/cotton.jpg,29.90,in stock,Demo Brand,000000000001
+P-002,Canvas Bag,Reusable bag,https://example.test/products/bag,,12.00,in stock,Demo Brand,
+P-003,Travel Mug,Insulated mug,not-a-url,https://example.test/images/mug.jpg,-4.00,available,Demo Brand,000000000003
